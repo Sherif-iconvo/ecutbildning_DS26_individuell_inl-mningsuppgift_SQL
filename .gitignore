@@ -1,5 +1,6 @@
 *.bak
-
+Anslutning SQL.ipynb
+Forsaljningsuppfoljning_AdventureWorks.sql
 
 # Byte-compiled / optimized / DLL files
 __pycache__/

@@ -1,4 +1,3 @@
-# ecutbildning_DS26_individuell_inl-mningsuppgift_SQL
 # Försäljningsuppföljning på AdventureWorks
 
 Individuell inlämningsuppgift i SQL (EC Utbildning). Analys av försäljning per produktkategori, månad och region i AdventureWorks2025, samt en återanvändbar periodrapport (VG).
@@ -26,5 +25,4 @@ Fyll i fälten överst i anslutningscellen i notebooken:
 Vid SQL-inloggning efterfrågas lösenordet dolt när cellen körs. Inget lösenord sparas i koden eller i repot.
 
 ## Köra
-Kör alla celler uppifrån och ned (Restart Kernel → Run All).
-ett arkiv för dataanalys över registrerade försäljning för det fiktiva företaget AdventureWorks. Detta är en del av Försäljningsuppföljning på AdventureWorks Individuell inlämningsuppgift.
+Kör alla celler uppifrån och ned (Restart Kernel → Run All). 
